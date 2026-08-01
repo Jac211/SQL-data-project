@@ -1,0 +1,38 @@
+name: build
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  warehouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: make setup
+
+      - name: Regenerate source data and confirm it matches what is committed
+        run: |
+          make data
+          git diff --exit-code --stat data/raw
+
+      - name: Build the warehouse
+        run: make build
+
+      - name: Run data quality tests
+        run: make test
+
+      - name: Run analysis queries
+        run: make analysis
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: analysis-output
+          path: analysis/output/*.csv
