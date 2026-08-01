@@ -1,0 +1,5 @@
+order_position,delivery_outcome,orders,avg_delivery_days,reordered,reorder_rate_90d_pct,pct_points_vs_on_time
+first order,late,2455,7.16,522,21.3,-11.3
+first order,on time,6872,4.56,2240,32.6,0.0
+repeat order,late,1178,7.12,256,21.7,-10.8
+repeat order,on time,3254,4.58,1059,32.5,0.0

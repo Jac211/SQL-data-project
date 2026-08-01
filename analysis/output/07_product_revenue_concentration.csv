@@ -1,0 +1,320 @@
+profit_rank,sku,product_name,category,is_discontinued,orders,units_sold,revenue_usd,gross_profit_usd,return_rate_pct,pct_of_profit,cumulative_pct_of_profit,cumulative_pct_of_catalogue,profit_decile
+1,TEN-BA-1031,Kestrel Backpacking Tent,Tents & Shelters,false,1111,1136,551015.71,156245.11,6.7,5.361,5.4,0.3,1
+2,APP-SO-1164,Ridgeline Socks,Apparel,false,681,691,176803.42,100628.80,17.8,3.453,8.8,0.6,1
+3,ACC-TR-1276,Kestrel Trekking Poles,Accessories,false,1221,1764,140885.98,80489.75,4.4,2.762,11.6,0.9,1
+4,TEN-TA-1030,Ridgeline Tarp,Tents & Shelters,false,333,340,170153.74,49993.07,3.5,1.715,13.3,1.3,1
+5,TEN-TA-1020,Alder Tarp,Tents & Shelters,false,437,441,144949.50,41171.58,5.2,1.413,14.7,1.6,1
+6,APP-TR-1147,Ridgeline Trousers,Apparel,false,392,397,68325.16,40659.55,19.4,1.395,16.1,1.9,1
+7,APP-RA-1181,Cirrus Rain Shell,Apparel,false,282,282,66665.69,40420.13,19.1,1.387,17.5,2.2,1
+8,NAV-SA-1258,Aurora Satellite Messenger,Navigation,false,269,275,127243.13,39931.63,6.5,1.37,18.9,2.5,1
+9,TEN-TA-1010,Cirrus Tarp,Tents & Shelters,false,169,171,99517.46,37842.98,2.9,1.298,20.2,2.8,1
+10,SLE-QU-1038,Vantage Quilt,Sleeping Bags,false,275,278,92443.77,36927.10,5.8,1.267,21.4,3.1,1
+11,TEN-BA-1011,Tundra Backpacking Tent,Tents & Shelters,false,297,297,132008.98,36715.54,5.7,1.26,22.7,3.4,1
+12,SLE-DO-1037,Alder Down Bag,Sleeping Bags,false,328,331,102342.36,35802.12,6.6,1.228,23.9,3.8,1
+13,SLE-QU-1052,Cirrus Quilt,Sleeping Bags,false,367,369,98970.48,35081.48,6.2,1.204,25.1,4.1,1
+14,NAV-GP-1257,Aurora GPS Unit,Navigation,false,227,230,101526.24,34162.24,4.8,1.172,26.3,4.4,1
+15,ACC-TR-1274,Alder Trekking Poles,Accessories,false,524,758,60624.48,33643.77,5.8,1.154,27.4,4.7,1
+16,COO-ST-1242,Kestrel Stove,Cookware,false,528,535,74606.83,30371.08,6.5,1.042,28.5,5.0,1
+17,FOO-HI-1116,Basalt Hiking Boot,Footwear,false,616,625,73845.93,29488.98,23.8,1.012,29.5,5.3,1
+18,TEN-BI-1014,Alder Bivy,Tents & Shelters,false,127,127,80630.43,29177.07,3.1,1.001,30.5,5.6,1
+19,NAV-CO-1264,Vantage Compass,Navigation,false,218,221,90225.05,28118.33,5.9,0.965,31.5,6.0,1
+20,ACC-DR-1298,Alder Dry Bag,Accessories,false,427,620,53501.36,27545.84,2.7,0.945,32.4,6.3,1
+21,APP-TR-1175,Aurora Trousers,Apparel,false,266,266,50486.19,27533.59,18.4,0.945,33.3,6.6,1
+22,TEN-TA-1022,Cirrus Tarp,Tents & Shelters,false,159,159,91904.83,25926.61,4.4,0.89,34.2,6.9,1
+23,APP-TR-1180,Meridian Trousers,Apparel,false,490,495,43957.35,25095.71,15.6,0.861,35.1,7.2,1
+24,BAC-MU-1072,Vantage Multi-day Pack,Backpacks,false,231,233,61191.55,24857.49,6.9,0.853,36.0,7.5,1
+25,BAC-MU-1090,Basalt Multi-day Pack,Backpacks,false,265,266,52796.37,22271.97,9.4,0.764,36.7,7.8,1
+26,FOO-CA-1139,Cirrus Camp Sandal,Footwear,false,304,312,54420.20,22002.70,23.4,0.755,37.5,8.2,1
+27,FOO-HI-1130,Kestrel Hiking Boot,Footwear,false,338,343,64463.13,21801.24,20.7,0.748,38.2,8.5,1
+28,BAC-DU-1068,Summit Duffel,Backpacks,false,189,189,50503.96,21604.46,7.4,0.741,39.0,8.8,1
+29,APP-SO-1155,Kestrel Socks,Apparel,false,178,180,36091.41,21511.76,20.6,0.738,39.7,9.1,1
+30,NAV-CO-1245,Kestrel Compass,Navigation,false,153,154,72613.17,20694.12,3.2,0.71,40.4,9.4,1
+31,FOO-HI-1102,Kestrel Hiking Boot,Footwear,false,576,589,58915.83,20678.33,22.6,0.71,41.1,9.7,1
+32,TEN-TA-1008,Ridgeline Tarp,Tents & Shelters,false,99,99,55453.52,19971.34,5.1,0.685,41.8,10.0,1
+33,NAV-GP-1247,Alder GPS Unit,Navigation,false,123,124,52573.17,19329.57,4.8,0.663,42.5,10.3,2
+34,BAC-DA-1080,Basalt Daypack,Backpacks,false,180,181,46445.22,19285.96,8.3,0.662,43.1,10.7,2
+35,SLE-SY-1051,Summit Synthetic Bag,Sleeping Bags,false,137,139,47412.99,18879.23,8.6,0.648,43.8,11.0,2
+36,BAC-HY-1095,Aurora Hydration Pack,Backpacks,false,180,181,46186.85,18837.05,14.9,0.646,44.4,11.3,2
+37,APP-TR-1145,Summit Trousers,Apparel,false,157,158,31536.53,18630.89,18.4,0.639,45.1,11.6,2
+38,TEN-BI-1026,Aurora Bivy,Tents & Shelters,false,108,109,59410.45,18276.91,11.9,0.627,45.7,11.9,2
+39,TEN-TA-1009,Ridgeline Tarp,Tents & Shelters,false,102,102,51359.18,18068.18,2.9,0.62,46.3,12.2,2
+40,ACC-DR-1293,Vantage Dry Bag,Accessories,false,319,465,32827.17,17577.02,5.2,0.603,46.9,12.5,2
+41,SLE-QU-1053,Summit Quilt,Sleeping Bags,false,119,119,47373.55,16098.19,8.4,0.552,47.5,12.9,2
+42,FOO-AP-1113,Summit Approach Shoe,Footwear,false,183,183,37871.71,15778.99,16.9,0.541,48.0,13.2,2
+43,TEN-FA-1006,Ridgeline Family Tent,Tents & Shelters,false,81,81,49492.56,15674.08,8.6,0.538,48.5,13.5,2
+44,TEN-TA-1021,Kestrel Tarp,Tents & Shelters,false,167,167,53685.31,15655.78,2.4,0.537,49.1,13.8,2
+45,NAV-CO-1269,Vantage Compass,Navigation,false,110,111,50919.49,15286.69,8.1,0.525,49.6,14.1,2
+46,APP-BA-1191,Summit Base Layer,Apparel,false,123,123,25529.59,15134.59,14.6,0.519,50.1,14.4,2
+47,APP-RA-1198,Alder Rain Shell,Apparel,false,105,105,24641.74,15039.64,17.1,0.516,50.6,14.7,2
+48,APP-TR-1207,Meridian Trousers,Apparel,false,136,137,24586.35,14849.61,16.8,0.51,51.2,15.0,2
+49,BAC-DA-1079,Aurora Daypack,Backpacks,false,228,228,34508.26,14763.10,11.8,0.507,51.7,15.4,2
+50,APP-IN-1166,Cirrus Insulated Jacket,Apparel,false,238,239,24005.44,14630.62,18.0,0.502,52.2,15.7,2
+51,SLE-DO-1034,Meridian Down Bag,Sleeping Bags,false,164,165,50449.87,14552.03,9.1,0.499,52.7,16.0,2
+52,BAC-HY-1082,Basalt Hydration Pack,Backpacks,false,179,182,38960.64,14208.00,4.9,0.488,53.1,16.3,2
+53,TEN-TA-1001,Aurora Tarp,Tents & Shelters,false,64,64,37995.98,13725.23,1.6,0.471,53.6,16.6,2
+54,FOO-TR-1104,Basalt Trail Runner,Footwear,false,196,198,34568.91,13635.27,20.2,0.468,54.1,16.9,2
+55,APP-BA-1178,Aurora Base Layer,Apparel,false,93,94,23680.67,13614.49,17.0,0.467,54.6,17.2,2
+56,TEN-BA-1004,Aurora Backpacking Tent,Tents & Shelters,false,73,73,36209.18,13567.52,6.8,0.466,55.0,17.6,2
+57,COO-WA-1233,Tundra Water Filter,Cookware,false,232,232,35937.71,13209.51,5.2,0.453,55.5,17.9,2
+58,SLE-SY-1056,Meridian Synthetic Bag,Sleeping Bags,false,110,110,34996.73,12607.61,7.3,0.433,55.9,18.2,2
+59,TEN-FA-1007,Alder Family Tent,Tents & Shelters,false,60,60,36245.98,12576.70,10.0,0.432,56.3,18.5,2
+60,APP-SO-1167,Summit Socks,Apparel,false,147,148,20280.92,12239.52,21.6,0.42,56.8,18.8,2
+61,FOO-HI-1125,Cirrus Hiking Boot,Footwear,false,154,154,30075.09,12129.49,20.1,0.416,57.2,19.1,2
+62,ACC-RE-1290,Summit Repair Kit,Accessories,false,285,387,23045.98,11970.58,2.8,0.411,57.6,19.4,2
+63,APP-SO-1171,Summit Socks,Apparel,false,133,133,19550.00,11766.82,21.8,0.404,58.0,19.7,2
+64,TEN-BI-1025,Alder Bivy,Tents & Shelters,false,67,67,31654.08,11728.96,4.5,0.402,58.4,20.1,2
+65,APP-RA-1168,Aurora Rain Shell,Apparel,false,93,93,20392.70,11612.14,12.9,0.398,58.8,20.4,3
+66,SLE-QU-1042,Meridian Quilt,Sleeping Bags,false,117,117,36843.09,11579.25,5.1,0.397,59.2,20.7,3
+67,APP-SO-1204,Ridgeline Socks,Apparel,false,68,69,18096.89,11326.49,14.5,0.389,59.6,21.0,3
+68,FOO-HI-1103,Basalt Hiking Boot,Footwear,false,192,193,29717.54,11315.96,19.7,0.388,60.0,21.3,3
+69,TEN-BA-1028,Cirrus Backpacking Tent,Tents & Shelters,false,56,56,29900.96,11252.11,3.6,0.386,60.3,21.6,3
+70,BAC-DA-1091,Cirrus Daypack,Backpacks,false,118,118,31952.00,11195.03,5.1,0.384,60.7,21.9,3
+71,SLE-SL-1046,Summit Sleeping Pad,Sleeping Bags,false,102,103,28341.76,11037.51,8.7,0.379,61.1,22.3,3
+72,TEN-TA-1013,Alder Tarp,Tents & Shelters,true,122,122,29420.89,10932.65,4.1,0.375,61.5,22.6,3
+73,SLE-DO-1048,Alder Down Bag,Sleeping Bags,false,119,120,33268.56,10571.28,9.2,0.363,61.8,22.9,3
+74,SLE-DO-1055,Tundra Down Bag,Sleeping Bags,false,91,91,33198.30,10471.42,3.3,0.359,62.2,23.2,3
+75,SLE-DO-1036,Aurora Down Bag,Sleeping Bags,false,72,72,28058.29,10332.19,4.2,0.355,62.6,23.5,3
+76,APP-SO-1202,Summit Socks,Apparel,false,96,96,16654.85,9956.44,20.8,0.342,62.9,23.8,3
+77,TEN-TA-1012,Cirrus Tarp,Tents & Shelters,false,48,48,27325.63,9817.57,4.2,0.337,63.2,24.1,3
+78,FOO-CA-1114,Cirrus Camp Sandal,Footwear,false,186,187,28609.84,9652.40,19.8,0.331,63.6,24.5,3
+79,SLE-QU-1045,Tundra Quilt,Sleeping Bags,false,126,128,28446.87,9588.51,5.5,0.329,63.9,24.8,3
+80,FOO-CA-1120,Basalt Camp Sandal,Footwear,false,158,159,27729.03,9480.10,17.6,0.325,64.2,25.1,3
+81,ACC-GA-1311,Aurora Gaiters,Accessories,false,140,190,16483.19,9318.20,0.5,0.32,64.5,25.4,3
+82,FOO-HI-1119,Meridian Hiking Boot,Footwear,false,109,109,23182.20,9299.98,20.2,0.319,64.9,25.7,3
+83,BAC-DU-1086,Vantage Duffel,Backpacks,false,102,103,25582.31,9247.06,8.7,0.317,65.2,26.0,3
+84,COO-BO-1230,Meridian Bottle,Cookware,false,406,414,21484.51,9056.71,8.0,0.311,65.5,26.3,3
+85,BAC-MU-1064,Tundra Multi-day Pack,Backpacks,false,73,73,23550.84,8950.32,9.6,0.307,65.8,26.6,3
+86,BAC-DU-1085,Summit Duffel,Backpacks,false,63,63,19968.10,8896.60,3.2,0.305,66.1,27.0,3
+87,APP-SO-1205,Basalt Socks,Apparel,false,83,83,14640.50,8724.58,15.7,0.299,66.4,27.3,3
+88,BAC-DU-1089,Cirrus Duffel,Backpacks,false,101,101,22250.62,8659.90,5.9,0.297,66.7,27.6,3
+89,COO-WA-1217,Ridgeline Water Filter,Cookware,false,140,140,19957.73,8547.63,7.9,0.293,67.0,27.9,3
+90,NAV-SA-1261,Aurora Satellite Messenger,Navigation,false,196,196,31418.45,8546.25,3.6,0.293,67.3,28.2,3
+91,NAV-GP-1253,Ridgeline GPS Unit,Navigation,false,159,161,29385.97,8319.40,5.6,0.285,67.6,28.5,3
+92,APP-RA-1188,Alder Rain Shell,Apparel,false,77,77,14648.56,8188.56,16.9,0.281,67.9,28.8,3
+93,TEN-FA-1032,Tundra Family Tent,Tents & Shelters,false,188,189,25344.52,8140.83,6.3,0.279,68.1,29.2,3
+94,SLE-DO-1047,Ridgeline Down Bag,Sleeping Bags,false,47,47,20796.10,8087.45,8.5,0.277,68.4,29.5,3
+95,FOO-CA-1110,Meridian Camp Sandal,Footwear,false,132,133,24524.31,8073.56,18.0,0.277,68.7,29.8,3
+96,FOO-TR-1132,Vantage Trail Runner,Footwear,false,162,162,22615.01,8073.33,19.1,0.277,69.0,30.1,3
+97,SLE-SY-1054,Cirrus Synthetic Bag,Sleeping Bags,false,74,74,21637.38,8034.49,4.1,0.276,69.2,30.4,4
+98,NAV-CO-1266,Cirrus Compass,Navigation,false,67,68,25357.72,8003.02,2.9,0.275,69.5,30.7,4
+99,TEN-FA-1019,Ridgeline Family Tent,Tents & Shelters,false,64,64,23707.05,7984.47,3.1,0.274,69.8,31.0,4
+100,BAC-DA-1094,Kestrel Daypack,Backpacks,false,68,68,18984.07,7847.62,4.4,0.269,70.1,31.3,4
+101,APP-TR-1153,Kestrel Trousers,Apparel,false,48,48,12722.67,7783.07,16.7,0.267,70.3,31.7,4
+102,BAC-DU-1076,Tundra Duffel,Backpacks,false,116,117,19642.65,7778.33,12.0,0.267,70.6,32.0,4
+103,FOO-HI-1123,Meridian Hiking Boot,Footwear,false,122,122,25077.84,7776.99,18.9,0.267,70.9,32.3,4
+104,TEN-BI-1003,Summit Bivy,Tents & Shelters,false,187,187,23575.77,7740.72,11.8,0.266,71.1,32.6,4
+105,FOO-CA-1121,Kestrel Camp Sandal,Footwear,false,97,97,20508.75,7725.76,19.6,0.265,71.4,32.9,4
+106,BAC-HY-1071,Ridgeline Hydration Pack,Backpacks,false,75,75,18462.25,7680.17,9.3,0.264,71.7,33.2,4
+107,ACC-FI-1279,Kestrel First Aid,Accessories,false,141,197,14486.04,7602.66,4.1,0.261,71.9,33.5,4
+108,APP-SO-1201,Basalt Socks,Apparel,false,81,81,13292.96,7566.96,16.0,0.26,72.2,33.9,4
+109,NAV-CO-1268,Ridgeline Compass,Navigation,false,103,104,29085.73,7564.65,2.9,0.26,72.4,34.2,4
+110,BAC-HY-1093,Kestrel Hydration Pack,Backpacks,false,72,72,16860.16,7499.51,9.7,0.257,72.7,34.5,4
+111,ACC-RE-1278,Vantage Repair Kit,Accessories,false,100,145,13195.91,7408.70,2.8,0.254,72.9,34.8,4
+112,ACC-FI-1277,Vantage First Aid,Accessories,false,142,189,13706.47,7378.71,4.2,0.253,73.2,35.1,4
+113,TEN-FA-1029,Basalt Family Tent,Tents & Shelters,false,153,155,21820.19,7271.87,7.1,0.25,73.4,35.4,4
+114,BAC-DU-1063,Tundra Duffel,Backpacks,false,86,86,19854.89,7205.41,8.1,0.247,73.7,35.7,4
+115,BAC-DU-1099,Meridian Duffel,Backpacks,false,141,141,17573.03,7183.16,10.6,0.246,73.9,36.1,4
+116,FOO-CA-1108,Meridian Camp Sandal,Footwear,false,281,282,18103.33,7171.13,19.9,0.246,74.2,36.4,4
+117,NAV-GP-1267,Vantage GPS Unit,Navigation,false,113,113,19913.29,7104.70,4.4,0.244,74.4,36.7,4
+118,APP-RA-1203,Kestrel Rain Shell,Apparel,false,46,46,12004.07,6940.47,21.7,0.238,74.7,37.0,4
+119,BAC-HY-1084,Basalt Hydration Pack,Backpacks,false,67,67,20777.89,6904.77,9.0,0.237,74.9,37.3,4
+120,APP-RA-1194,Kestrel Rain Shell,Apparel,false,59,59,11678.90,6900.20,16.9,0.237,75.1,37.6,4
+121,APP-IN-1195,Summit Insulated Jacket,Apparel,false,82,82,12503.63,6889.79,19.5,0.236,75.4,37.9,4
+122,ACC-FI-1291,Tundra First Aid,Accessories,false,159,215,12640.37,6864.13,4.2,0.236,75.6,38.2,4
+123,ACC-FI-1313,Alder First Aid,Accessories,false,100,145,12045.11,6853.59,2.1,0.235,75.9,38.6,4
+124,ACC-RE-1282,Vantage Repair Kit,Accessories,false,186,254,13394.06,6818.26,4.3,0.234,76.1,38.9,4
+125,APP-BA-1157,Aurora Base Layer,Apparel,false,60,60,11330.14,6795.99,11.7,0.233,76.3,39.2,4
+126,APP-TR-1161,Kestrel Trousers,Apparel,false,64,64,11432.49,6777.29,17.2,0.233,76.6,39.5,4
+127,ACC-RE-1301,Ridgeline Repair Kit,Accessories,false,120,168,12720.69,6719.73,9.5,0.231,76.8,39.8,4
+128,FOO-CA-1122,Ridgeline Camp Sandal,Footwear,false,96,97,16548.85,6667.70,17.5,0.229,77.0,40.1,4
+129,APP-BA-1151,Meridian Base Layer,Apparel,false,48,48,11711.38,6612.91,20.8,0.227,77.2,40.4,5
+130,NAV-CO-1265,Aurora Compass,Navigation,false,83,83,18773.80,6599.56,6.0,0.226,77.5,40.8,5
+131,SLE-QU-1049,Tundra Quilt,Sleeping Bags,false,73,74,21072.72,6588.01,5.4,0.226,77.7,41.1,5
+132,FOO-HI-1109,Alder Hiking Boot,Footwear,true,161,163,17902.95,6471.75,22.1,0.222,77.9,41.4,5
+133,FOO-AP-1106,Vantage Approach Shoe,Footwear,false,106,106,20417.59,6468.79,11.3,0.222,78.1,41.7,5
+134,ACC-FI-1284,Meridian First Aid,Accessories,false,139,194,12118.36,6465.88,6.7,0.222,78.4,42.0,5
+135,ACC-FI-1310,Cirrus First Aid,Accessories,false,117,166,11959.91,6457.03,3.0,0.222,78.6,42.3,5
+136,NAV-GP-1262,Aurora GPS Unit,Navigation,false,55,55,20114.50,6357.90,1.8,0.218,78.8,42.6,5
+137,APP-TR-1154,Alder Trousers,Apparel,false,39,39,10484.19,6322.23,10.3,0.217,79.0,42.9,5
+138,SLE-SL-1043,Basalt Sleeping Pad,Sleeping Bags,true,52,52,18227.43,6290.05,5.8,0.216,79.2,43.3,5
+139,ACC-FI-1309,Basalt First Aid,Accessories,false,93,134,11077.06,6249.71,3.0,0.214,79.4,43.6,5
+140,APP-TR-1174,Ridgeline Trousers,Apparel,false,45,46,10304.44,6217.15,13.0,0.213,79.7,43.9,5
+141,COO-CO-1236,Vantage Cook Set,Cookware,false,138,139,13577.91,6177.72,5.8,0.212,79.9,44.2,5
+142,BAC-HY-1077,Alder Hydration Pack,Backpacks,false,72,73,15594.53,6166.23,4.1,0.212,80.1,44.5,5
+143,SLE-QU-1035,Kestrel Quilt,Sleeping Bags,false,43,43,19712.24,6110.08,4.7,0.21,80.3,44.8,5
+144,APP-IN-1172,Alder Insulated Jacket,Apparel,true,43,43,10103.73,5957.25,18.6,0.204,80.5,45.1,5
+145,FOO-CA-1142,Summit Camp Sandal,Footwear,false,92,92,16632.08,5941.61,26.1,0.204,80.7,45.5,5
+146,COO-CO-1212,Kestrel Cook Set,Cookware,false,105,105,16269.70,5938.70,4.8,0.204,80.9,45.8,5
+147,APP-BA-1206,Kestrel Base Layer,Apparel,false,58,58,10544.00,5930.65,15.5,0.203,81.1,46.1,5
+148,ACC-GA-1271,Basalt Gaiters,Accessories,false,203,282,11361.90,5887.70,3.9,0.202,81.3,46.4,5
+149,APP-SO-1173,Tundra Socks,Apparel,false,89,89,9711.72,5809.70,18.0,0.199,81.5,46.7,5
+150,BAC-DA-1098,Tundra Daypack,Backpacks,false,96,96,16361.18,5741.09,10.4,0.197,81.7,47.0,5
+151,FOO-HI-1140,Basalt Hiking Boot,Footwear,false,148,148,15963.17,5674.89,18.2,0.195,81.9,47.3,5
+152,FOO-HI-1127,Meridian Hiking Boot,Footwear,false,126,126,14302.64,5665.28,20.6,0.194,82.1,47.6,5
+153,ACC-GA-1275,Summit Gaiters,Accessories,false,145,198,10507.46,5664.36,5.6,0.194,82.3,48.0,5
+154,FOO-AP-1115,Vantage Approach Shoe,Footwear,false,134,134,16686.23,5662.67,25.4,0.194,82.5,48.3,5
+155,SLE-SL-1058,Ridgeline Sleeping Pad,Sleeping Bags,false,52,52,14631.85,5638.09,7.7,0.193,82.7,48.6,5
+156,SLE-QU-1040,Kestrel Quilt,Sleeping Bags,false,54,54,16239.15,5581.65,9.3,0.192,82.9,48.9,5
+157,NAV-CO-1259,Ridgeline Compass,Navigation,false,45,45,18749.98,5564.53,,0.191,83.1,49.2,5
+158,SLE-SL-1041,Summit Sleeping Pad,Sleeping Bags,false,90,90,14784.55,5558.14,12.2,0.191,83.2,49.5,5
+159,COO-BO-1237,Cirrus Bottle,Cookware,true,76,76,12055.40,5556.65,1.3,0.191,83.4,49.8,5
+160,APP-TR-1163,Tundra Trousers,Apparel,true,42,42,9566.54,5522.24,7.1,0.189,83.6,50.2,5
+161,APP-SO-1152,Tundra Socks,Apparel,false,91,91,9802.35,5496.65,24.2,0.189,83.8,50.5,6
+162,ACC-TR-1292,Summit Trekking Poles,Accessories,false,101,136,9385.37,5491.13,2.2,0.188,84.0,50.8,6
+163,BAC-DU-1067,Aurora Duffel,Backpacks,false,70,70,12399.02,5462.22,10.0,0.187,84.2,51.1,6
+164,APP-BA-1184,Kestrel Base Layer,Apparel,false,55,55,9509.84,5454.94,18.2,0.187,84.4,51.4,6
+165,BAC-HY-1078,Cirrus Hydration Pack,Backpacks,false,131,132,13458.21,5426.95,9.1,0.186,84.6,51.7,6
+166,ACC-GA-1319,Summit Gaiters,Accessories,false,231,315,10021.95,5412.25,1.6,0.186,84.7,52.0,6
+167,FOO-HI-1134,Ridgeline Hiking Boot,Footwear,false,81,81,18629.02,5398.94,12.3,0.185,84.9,52.4,6
+168,APP-RA-1187,Alder Rain Shell,Apparel,false,68,68,9158.69,5353.31,26.5,0.184,85.1,52.7,6
+169,ACC-TR-1314,Basalt Trekking Poles,Accessories,false,100,142,9533.64,5346.72,4.2,0.183,85.3,53.0,6
+170,ACC-GA-1308,Tundra Gaiters,Accessories,false,150,214,9446.70,5326.22,5.1,0.183,85.5,53.3,6
+171,FOO-CA-1107,Summit Camp Sandal,Footwear,false,81,81,15390.42,5324.75,17.3,0.183,85.7,53.6,6
+172,FOO-AP-1118,Vantage Approach Shoe,Footwear,false,131,131,13696.45,5214.55,23.7,0.179,85.8,53.9,6
+173,FOO-HI-1136,Vantage Hiking Boot,Footwear,false,95,96,14229.60,5055.64,27.1,0.173,86.0,54.2,6
+174,FOO-AP-1126,Alder Approach Shoe,Footwear,false,84,84,14456.34,5014.68,14.3,0.172,86.2,54.5,6
+175,ACC-TR-1283,Tundra Trekking Poles,Accessories,false,128,186,9301.60,5004.66,2.7,0.172,86.4,54.9,6
+176,APP-TR-1162,Aurora Trousers,Apparel,false,60,60,8340.28,4966.12,16.7,0.17,86.5,55.2,6
+177,ACC-DR-1288,Cirrus Dry Bag,Accessories,false,83,114,8601.40,4927.08,10.5,0.169,86.7,55.5,6
+178,TEN-BI-1023,Aurora Bivy,Tents & Shelters,false,66,66,17104.55,4919.59,3.0,0.169,86.9,55.8,6
+179,COO-WA-1228,Alder Water Filter,Cookware,false,74,74,11335.86,4906.81,5.4,0.168,87.0,56.1,6
+180,SLE-SL-1033,Ridgeline Sleeping Pad,Sleeping Bags,false,89,89,15230.42,4906.62,7.9,0.168,87.2,56.4,6
+181,BAC-MU-1081,Cirrus Multi-day Pack,Backpacks,false,64,64,12424.21,4824.22,7.8,0.166,87.4,56.7,6
+182,ACC-DR-1270,Ridgeline Dry Bag,Accessories,false,97,136,8376.22,4783.02,4.4,0.164,87.5,57.1,6
+183,FOO-CA-1129,Ridgeline Camp Sandal,Footwear,false,92,92,12957.72,4735.68,27.2,0.162,87.7,57.4,6
+184,TEN-TA-1005,Tundra Tarp,Tents & Shelters,false,55,55,12026.25,4668.79,3.6,0.16,87.9,57.7,6
+185,ACC-TR-1299,Kestrel Trekking Poles,Accessories,false,103,142,8024.86,4648.30,7.0,0.159,88.0,58.0,6
+186,APP-TR-1192,Aurora Trousers,Apparel,false,89,89,8066.51,4624.43,21.3,0.159,88.2,58.3,6
+187,BAC-MU-1070,Meridian Multi-day Pack,Backpacks,false,55,55,13790.16,4617.36,10.9,0.158,88.3,58.6,6
+188,FOO-TR-1137,Kestrel Trail Runner,Footwear,false,59,59,10949.74,4610.86,22.0,0.158,88.5,58.9,6
+189,NAV-GP-1255,Tundra GPS Unit,Navigation,false,49,49,13963.82,4602.38,10.2,0.158,88.7,59.2,6
+190,TEN-TA-1017,Aurora Tarp,Tents & Shelters,false,79,79,15612.34,4567.09,5.1,0.157,88.8,59.6,6
+191,TEN-FA-1027,Kestrel Family Tent,Tents & Shelters,false,54,54,15835.67,4393.67,7.4,0.151,89.0,59.9,6
+192,APP-SO-1158,Basalt Socks,Apparel,false,47,47,7311.31,4350.29,12.8,0.149,89.1,60.2,6
+193,ACC-GA-1316,Tundra Gaiters,Accessories,false,79,120,8020.34,4313.78,2.5,0.148,89.3,60.5,7
+194,TEN-TA-1016,Ridgeline Tarp,Tents & Shelters,false,66,66,14223.69,4288.19,7.6,0.147,89.4,60.8,7
+195,BAC-DU-1074,Kestrel Duffel,Backpacks,false,68,68,11495.34,4249.86,2.9,0.146,89.6,61.1,7
+196,APP-BA-1179,Aurora Base Layer,Apparel,false,76,76,7540.91,4225.23,14.5,0.145,89.7,61.4,7
+197,ACC-RE-1272,Ridgeline Repair Kit,Accessories,false,150,205,7391.09,4219.69,2.0,0.145,89.8,61.8,7
+198,BAC-HY-1062,Aurora Hydration Pack,Backpacks,false,89,89,11193.28,4186.84,5.6,0.144,90.0,62.1,7
+199,FOO-AP-1141,Ridgeline Approach Shoe,Footwear,false,63,63,11636.61,4141.14,23.8,0.142,90.1,62.4,7
+200,FOO-TR-1101,Ridgeline Trail Runner,Footwear,false,66,66,11347.60,4116.82,24.2,0.141,90.3,62.7,7
+201,NAV-HE-1244,Basalt Headlamp,Navigation,false,49,49,12973.38,4107.80,6.1,0.141,90.4,63.0,7
+202,ACC-RE-1320,Alder Repair Kit,Accessories,false,97,131,7595.00,4100.92,8.4,0.141,90.6,63.3,7
+203,ACC-TR-1289,Meridian Trekking Poles,Accessories,false,67,97,7632.78,4087.42,6.2,0.14,90.7,63.6,7
+204,FOO-TR-1111,Ridgeline Trail Runner,Footwear,false,74,74,11523.88,4073.00,16.2,0.14,90.8,63.9,7
+205,COO-CO-1223,Cirrus Cook Set,Cookware,false,87,87,10523.43,4068.53,3.4,0.14,91.0,64.3,7
+206,COO-ST-1226,Alder Stove,Cookware,false,86,86,10716.48,4067.10,4.7,0.14,91.1,64.6,7
+207,SLE-SY-1039,Summit Synthetic Bag,Sleeping Bags,false,44,44,10712.30,3997.32,6.8,0.137,91.2,64.9,7
+208,ACC-TR-1296,Alder Trekking Poles,Accessories,false,111,153,7587.36,3971.72,3.3,0.136,91.4,65.2,7
+209,FOO-CA-1112,Summit Camp Sandal,Footwear,false,81,81,11017.66,3952.16,22.2,0.136,91.5,65.5,7
+210,NAV-SA-1246,Summit Satellite Messenger,Navigation,false,71,71,12071.52,3814.29,2.8,0.131,91.6,65.8,7
+211,COO-WA-1220,Cirrus Water Filter,Cookware,false,71,71,9106.00,3685.42,7.0,0.126,91.8,66.1,7
+212,BAC-DU-1073,Aurora Duffel,Backpacks,false,130,132,10247.29,3675.15,8.3,0.126,91.9,66.5,7
+213,ACC-DR-1302,Kestrel Dry Bag,Accessories,false,123,170,6855.50,3671.00,3.5,0.126,92.0,66.8,7
+214,COO-CO-1243,Kestrel Cook Set,Cookware,false,85,85,8999.20,3519.20,5.9,0.121,92.1,67.1,7
+215,ACC-FI-1281,Alder First Aid,Accessories,false,260,363,6315.48,3518.76,5.2,0.121,92.3,67.4,7
+216,FOO-CA-1105,Summit Camp Sandal,Footwear,false,67,68,8860.94,3489.56,25.0,0.12,92.4,67.7,7
+217,ACC-GA-1305,Ridgeline Gaiters,Accessories,false,84,114,6476.14,3468.04,4.4,0.119,92.5,68.0,7
+218,APP-SO-1196,Alder Socks,Apparel,false,92,92,5969.40,3447.25,22.8,0.118,92.6,68.3,7
+219,APP-TR-1200,Aurora Trousers,Apparel,false,83,84,5892.26,3442.10,16.7,0.118,92.7,68.7,7
+220,APP-SO-1148,Meridian Socks,Apparel,false,63,64,5510.95,3367.63,17.2,0.116,92.9,69.0,7
+221,BAC-DA-1066,Aurora Daypack,Backpacks,false,65,66,8458.01,3365.72,6.1,0.115,93.0,69.3,7
+222,ACC-FI-1307,Meridian First Aid,Accessories,false,50,78,6557.44,3336.94,6.4,0.114,93.1,69.6,7
+223,APP-TR-1185,Cirrus Trousers,Apparel,false,31,31,5696.66,3328.23,9.7,0.114,93.2,69.9,7
+224,ACC-TR-1312,Summit Trekking Poles,Accessories,true,179,253,5761.83,3326.83,1.2,0.114,93.3,70.2,7
+225,APP-IN-1186,Ridgeline Insulated Jacket,Apparel,true,37,37,5822.67,3277.05,10.8,0.112,93.4,70.5,8
+226,ACC-GA-1295,Aurora Gaiters,Accessories,false,91,115,5752.22,3274.22,8.7,0.112,93.5,70.8,8
+227,ACC-GA-1287,Summit Gaiters,Accessories,true,69,93,6072.63,3268.95,6.5,0.112,93.7,71.2,8
+228,BAC-DA-1075,Vantage Daypack,Backpacks,false,100,100,9392.32,3252.78,16.0,0.112,93.8,71.5,8
+229,COO-ST-1215,Ridgeline Stove,Cookware,false,71,71,8959.19,3230.09,8.5,0.111,93.9,71.8,8
+230,COO-BO-1227,Alder Bottle,Cookware,false,196,199,8679.46,3193.94,4.5,0.11,94.0,72.1,8
+231,FOO-CA-1100,Cirrus Camp Sandal,Footwear,false,68,68,7676.54,3173.48,20.6,0.109,94.1,72.4,8
+232,COO-WA-1222,Cirrus Water Filter,Cookware,false,94,94,8488.48,3163.21,7.4,0.109,94.2,72.7,8
+233,APP-TR-1199,Vantage Trousers,Apparel,false,46,46,5200.49,3134.49,17.4,0.108,94.3,73.0,8
+234,COO-ST-1211,Basalt Stove,Cookware,false,66,66,7834.51,3102.35,3.0,0.106,94.4,73.4,8
+235,COO-BO-1231,Summit Bottle,Cookware,false,48,48,7441.61,3062.21,6.3,0.105,94.5,73.7,8
+236,FOO-TR-1133,Meridian Trail Runner,Footwear,false,40,40,7996.72,2990.96,22.5,0.103,94.6,74.0,8
+237,COO-BO-1225,Summit Bottle,Cookware,false,83,83,7576.27,2951.65,6.0,0.101,94.7,74.3,8
+238,APP-SO-1160,Alder Socks,Apparel,false,45,45,4834.39,2948.74,13.3,0.101,94.8,74.6,8
+239,APP-SO-1149,Summit Socks,Apparel,false,42,42,4781.61,2914.73,26.2,0.1,94.9,74.9,8
+240,COO-BO-1240,Meridian Bottle,Cookware,false,64,64,6976.70,2851.84,3.1,0.098,95.0,75.2,8
+241,FOO-AP-1143,Summit Approach Shoe,Footwear,false,121,121,7912.81,2839.35,24.0,0.097,95.1,75.5,8
+242,ACC-RE-1318,Alder Repair Kit,Accessories,false,88,138,5433.13,2816.23,5.8,0.097,95.2,75.9,8
+243,COO-WA-1238,Meridian Water Filter,Cookware,false,78,78,6098.44,2782.12,9.0,0.095,95.3,76.2,8
+244,SLE-SY-1057,Summit Synthetic Bag,Sleeping Bags,false,38,38,7017.68,2736.83,7.9,0.094,95.4,76.5,8
+245,SLE-QU-1050,Vantage Quilt,Sleeping Bags,false,49,49,7377.99,2690.13,8.2,0.092,95.5,76.8,8
+246,NAV-HE-1248,Basalt Headlamp,Navigation,false,80,80,7493.69,2688.89,3.8,0.092,95.6,77.1,8
+247,COO-CO-1221,Alder Cook Set,Cookware,false,46,46,6155.30,2682.38,4.3,0.092,95.7,77.4,8
+248,FOO-TR-1135,Tundra Trail Runner,Footwear,false,64,64,6969.35,2661.23,18.8,0.091,95.8,77.7,8
+249,BAC-DA-1096,Alder Daypack,Backpacks,false,30,30,7711.21,2656.27,20.0,0.091,95.9,78.1,8
+250,COO-ST-1241,Tundra Stove,Cookware,false,78,78,7037.69,2648.93,6.4,0.091,96.0,78.4,8
+251,ACC-TR-1306,Aurora Trekking Poles,Accessories,false,88,117,4511.94,2628.74,8.5,0.09,96.1,78.7,8
+252,APP-RA-1156,Cirrus Rain Shell,Apparel,false,27,27,4781.46,2627.74,14.8,0.09,96.1,79.0,8
+253,APP-IN-1190,Ridgeline Insulated Jacket,Apparel,false,48,48,4489.47,2594.89,10.4,0.089,96.2,79.3,8
+254,SLE-DO-1060,Vantage Down Bag,Sleeping Bags,true,21,21,8977.55,2572.15,4.8,0.088,96.3,79.6,8
+255,TEN-BA-1018,Summit Backpacking Tent,Tents & Shelters,true,26,26,6471.17,2520.05,7.7,0.086,96.4,79.9,8
+256,COO-CO-1235,Cirrus Cook Set,Cookware,false,52,52,6395.15,2488.15,3.8,0.085,96.5,80.3,8
+257,BAC-HY-1083,Kestrel Hydration Pack,Backpacks,false,66,66,6388.59,2464.95,4.5,0.085,96.6,80.6,9
+258,SLE-DO-1044,Aurora Down Bag,Sleeping Bags,false,47,47,6532.03,2459.39,8.5,0.084,96.7,80.9,9
+259,COO-WA-1218,Cirrus Water Filter,Cookware,false,67,68,7002.14,2455.40,5.9,0.084,96.7,81.2,9
+260,FOO-HI-1117,Meridian Hiking Boot,Footwear,false,80,80,7330.24,2411.92,20.0,0.083,96.8,81.5,9
+261,COO-ST-1214,Ridgeline Stove,Cookware,false,122,122,5573.90,2407.31,3.3,0.083,96.9,81.8,9
+262,ACC-GA-1317,Vantage Gaiters,Accessories,false,137,198,4399.30,2400.58,3.5,0.082,97.0,82.1,9
+263,FOO-CA-1124,Basalt Camp Sandal,Footwear,false,101,101,7553.45,2395.22,14.9,0.082,97.1,82.4,9
+264,FOO-HI-1131,Ridgeline Hiking Boot,Footwear,false,53,53,6548.31,2315.95,20.8,0.079,97.2,82.8,9
+265,ACC-GA-1285,Cirrus Gaiters,Accessories,false,52,72,4100.82,2287.12,2.8,0.078,97.2,83.1,9
+266,COO-WA-1232,Cirrus Water Filter,Cookware,false,50,50,5360.40,2285.66,6.0,0.078,97.3,83.4,9
+267,ACC-GA-1294,Ridgeline Gaiters,Accessories,false,101,148,4023.11,2266.31,3.4,0.078,97.4,83.7,9
+268,APP-RA-1189,Kestrel Rain Shell,Apparel,false,46,46,3736.01,2228.17,17.4,0.076,97.5,84.0,9
+269,ACC-FI-1297,Ridgeline First Aid,Accessories,false,103,148,4107.86,2215.97,3.4,0.076,97.5,84.3,9
+270,NAV-SA-1250,Meridian Satellite Messenger,Navigation,false,63,63,7243.43,2180.05,6.3,0.075,97.6,84.6,9
+271,APP-RA-1183,Basalt Rain Shell,Apparel,false,56,56,3622.69,2173.68,19.6,0.075,97.7,85.0,9
+272,APP-BA-1177,Alder Base Layer,Apparel,false,37,37,3717.30,2162.55,37.8,0.074,97.8,85.3,9
+273,SLE-SY-1059,Ridgeline Synthetic Bag,Sleeping Bags,false,71,71,5594.33,2133.78,5.6,0.073,97.8,85.6,9
+274,COO-BO-1209,Basalt Bottle,Cookware,false,88,88,5151.30,2130.40,3.4,0.073,97.9,85.9,9
+275,BAC-DA-1097,Cirrus Daypack,Backpacks,false,90,90,5670.33,2083.53,7.8,0.071,98.0,86.2,9
+276,BAC-MU-1069,Tundra Multi-day Pack,Backpacks,false,40,40,5707.44,2057.20,20.0,0.071,98.1,86.5,9
+277,BAC-HY-1065,Meridian Hydration Pack,Backpacks,true,58,59,4818.50,2050.46,8.5,0.07,98.1,86.8,9
+278,COO-CO-1224,Aurora Cook Set,Cookware,false,98,98,5593.92,2045.97,7.1,0.07,98.2,87.1,9
+279,BAC-DU-1088,Ridgeline Duffel,Backpacks,false,40,40,5357.55,2038.35,12.5,0.07,98.3,87.5,9
+280,COO-ST-1239,Cirrus Stove,Cookware,false,56,56,4765.32,2032.92,5.4,0.07,98.3,87.8,9
+281,SLE-SY-1061,Cirrus Synthetic Bag,Sleeping Bags,false,58,58,5596.65,2008.45,6.9,0.069,98.4,88.1,9
+282,APP-SO-1169,Summit Socks,Apparel,false,52,53,3298.82,1980.67,28.3,0.068,98.5,88.4,9
+283,FOO-HI-1128,Ridgeline Hiking Boot,Footwear,false,66,66,5611.85,1959.37,21.2,0.067,98.5,88.7,9
+284,FOO-CA-1138,Ridgeline Camp Sandal,Footwear,false,55,56,4409.23,1851.73,12.5,0.064,98.6,89.0,9
+285,FOO-AP-1144,Tundra Approach Shoe,Footwear,false,85,85,4517.73,1738.21,29.4,0.06,98.7,89.3,9
+286,APP-SO-1193,Kestrel Socks,Apparel,true,17,17,3012.68,1714.44,11.8,0.059,98.7,89.7,9
+287,NAV-HE-1252,Tundra Headlamp,Navigation,false,36,36,5560.87,1669.57,2.8,0.057,98.8,90.0,9
+288,APP-SO-1165,Kestrel Socks,Apparel,false,59,59,2843.04,1617.51,13.6,0.055,98.8,90.3,9
+289,APP-BA-1197,Kestrel Base Layer,Apparel,false,57,57,2714.36,1606.86,15.8,0.055,98.9,90.6,10
+290,ACC-DR-1304,Kestrel Dry Bag,Accessories,false,123,164,2886.12,1573.14,5.5,0.054,98.9,90.9,10
+291,ACC-FI-1315,Aurora First Aid,Accessories,true,73,100,3029.64,1551.02,8.0,0.053,99.0,91.2,10
+292,ACC-TR-1300,Kestrel Trekking Poles,Accessories,false,47,63,2642.95,1524.70,,0.052,99.0,91.5,10
+293,ACC-RE-1303,Basalt Repair Kit,Accessories,false,100,141,2585.41,1476.19,1.4,0.051,99.1,91.8,10
+294,APP-BA-1150,Ridgeline Base Layer,Apparel,false,58,58,2614.14,1445.34,19.0,0.05,99.1,92.2,10
+295,NAV-CO-1251,Cirrus Compass,Navigation,false,42,42,5454.38,1441.71,2.4,0.049,99.2,92.5,10
+296,COO-BO-1234,Meridian Bottle,Cookware,false,55,55,3230.39,1401.36,3.6,0.048,99.2,92.8,10
+297,APP-BA-1182,Ridgeline Base Layer,Apparel,false,65,65,2458.69,1378.02,20.0,0.047,99.3,93.1,10
+298,NAV-SA-1260,Aurora Satellite Messenger,Navigation,false,56,56,4873.65,1374.03,8.9,0.047,99.3,93.4,10
+299,APP-RA-1208,Aurora Rain Shell,Apparel,false,73,73,2310.84,1366.20,15.1,0.047,99.4,93.7,10
+300,NAV-GP-1256,Summit GPS Unit,Navigation,false,17,17,5173.89,1338.05,17.6,0.046,99.4,94.0,10
+301,NAV-GP-1249,Meridian GPS Unit,Navigation,false,39,39,3882.07,1314.19,7.7,0.045,99.5,94.4,10
+302,BAC-DA-1092,Alder Daypack,Backpacks,false,38,38,3335.09,1280.59,7.9,0.044,99.5,94.7,10
+303,APP-BA-1176,Kestrel Base Layer,Apparel,true,22,22,2108.19,1252.03,31.8,0.043,99.6,95.0,10
+304,BAC-DU-1087,Aurora Duffel,Backpacks,false,31,31,3272.90,1234.49,12.9,0.042,99.6,95.3,10
+305,APP-TR-1159,Vantage Trousers,Apparel,false,42,42,2052.91,1233.89,28.6,0.042,99.6,95.6,10
+306,APP-SO-1146,Alder Socks,Apparel,false,38,38,1961.24,1086.74,15.8,0.037,99.7,95.9,10
+307,ACC-TR-1286,Summit Trekking Poles,Accessories,false,105,147,1939.87,1083.07,5.4,0.037,99.7,96.2,10
+308,APP-BA-1170,Kestrel Base Layer,Apparel,false,67,67,1838.72,1020.39,16.4,0.035,99.8,96.6,10
+309,TEN-BI-1024,Cirrus Bivy,Tents & Shelters,false,20,20,3269.67,1013.47,10.0,0.035,99.8,96.9,10
+310,NAV-HE-1263,Tundra Headlamp,Navigation,true,25,25,3339.15,961.83,12.0,0.033,99.8,97.2,10
+311,COO-BO-1219,Vantage Bottle,Cookware,true,42,42,2021.72,953.66,,0.033,99.9,97.5,10
+312,TEN-TA-1002,Aurora Tarp,Tents & Shelters,false,21,21,2806.03,894.44,9.5,0.031,99.9,97.8,10
+313,COO-CO-1216,Alder Cook Set,Cookware,false,49,49,2260.95,862.80,10.2,0.03,99.9,98.1,10
+314,NAV-CO-1254,Tundra Compass,Navigation,false,27,27,2433.86,737.54,11.1,0.025,99.9,98.4,10
+315,COO-BO-1213,Aurora Bottle,Cookware,false,53,53,1841.36,685.36,7.5,0.024,100.0,98.7,10
+316,COO-ST-1229,Vantage Stove,Cookware,false,33,33,1215.40,535.08,3.0,0.018,100.0,99.1,10
+317,ACC-RE-1280,Summit Repair Kit,Accessories,true,42,49,433.29,251.40,4.1,0.009,100.0,99.4,10
+318,ACC-FI-1273,Vantage First Aid,Accessories,true,10,15,331.05,177.90,,0.006,100.0,99.7,10
+319,COO-BO-1210,Cirrus Bottle,Cookware,true,2,2,85.25,33.25,,0.001,100.0,100.0,10
