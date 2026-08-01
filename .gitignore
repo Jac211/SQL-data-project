@@ -1,0 +1,5 @@
+warehouse.duckdb
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
