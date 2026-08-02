@@ -1,0 +1,290 @@
+subcategory_a,subcategory_b,orders_with_both,orders_with_a,orders_with_b,support_pct,confidence_a_to_b_pct,confidence_b_to_a_pct,lift
+Daypack,GPS Unit,100,989,762,0.58,10.1,13.1,2.28
+Daypack,Satellite Messenger,83,989,642,0.48,8.4,12.9,2.24
+Compass,Hydration Pack,102,831,959,0.59,12.3,10.6,2.2
+Bivy,Down Bag,63,570,862,0.37,11.1,7.3,2.2
+GPS Unit,Multi-day Pack,69,762,720,0.4,9.1,9.6,2.16
+Bivy,Quilt,84,570,1175,0.49,14.7,7.1,2.15
+Multi-day Pack,Satellite Messenger,58,720,642,0.34,8.1,9.0,2.15
+Family Tent,Stove,75,595,1017,0.44,12.6,7.4,2.13
+Family Tent,Quilt,86,595,1175,0.5,14.5,7.3,2.11
+Duffel,GPS Unit,100,1081,762,0.58,9.3,13.1,2.08
+Backpacking Tent,Bottle,202,1539,1092,1.18,13.1,18.5,2.06
+Hydration Pack,Satellite Messenger,74,959,642,0.43,7.7,11.5,2.06
+Bivy,Water Filter,54,570,792,0.31,9.5,6.8,2.05
+Cook Set,Family Tent,46,647,595,0.27,7.1,7.7,2.05
+Compass,Duffel,107,831,1081,0.62,12.9,9.9,2.04
+Backpacking Tent,Synthetic Bag,96,1539,525,0.56,6.2,18.3,2.04
+GPS Unit,Hydration Pack,87,762,959,0.51,11.4,9.1,2.04
+Stove,Tarp,222,1017,1843,1.29,21.8,12.0,2.03
+Backpacking Tent,Quilt,211,1539,1175,1.23,13.7,18.0,2.0
+Duffel,Satellite Messenger,81,1081,642,0.47,7.5,12.6,2.0
+Down Bag,Tarp,182,862,1843,1.06,21.1,9.9,1.97
+Bivy,Stove,66,570,1017,0.38,11.6,6.5,1.95
+Sleeping Pad,Tarp,78,380,1843,0.45,20.5,4.2,1.91
+Backpacking Tent,Down Bag,147,1539,862,0.86,9.6,17.1,1.9
+Backpacking Tent,Water Filter,135,1539,792,0.79,8.8,17.0,1.9
+Quilt,Tarp,239,1175,1843,1.39,20.3,13.0,1.89
+Bottle,Tarp,220,1092,1843,1.28,20.1,11.9,1.88
+Backpacking Tent,Cook Set,108,1539,647,0.63,7.0,16.7,1.86
+Bivy,Bottle,67,570,1092,0.39,11.8,6.1,1.85
+Synthetic Bag,Tarp,104,525,1843,0.61,19.8,5.6,1.84
+Tarp,Water Filter,153,1843,792,0.89,8.3,19.3,1.8
+Cook Set,Tarp,124,647,1843,0.72,19.2,6.7,1.78
+Compass,Multi-day Pack,62,831,720,0.36,7.5,8.6,1.78
+Down Bag,Family Tent,53,862,595,0.31,6.1,8.9,1.77
+Backpacking Tent,Stove,161,1539,1017,0.94,10.5,15.8,1.76
+Backpacking Tent,Sleeping Pad,60,1539,380,0.35,3.9,15.8,1.76
+Compass,Daypack,83,831,989,0.48,10.0,8.4,1.73
+Bottle,Family Tent,61,1092,595,0.36,5.6,10.3,1.61
+Family Tent,Water Filter,42,595,792,0.24,7.1,5.3,1.53
+Gaiters,Trail Runner,83,1444,649,0.48,5.7,12.8,1.52
+Hiking Boot,Insulated Jacket,106,2711,443,0.62,3.9,23.9,1.51
+Approach Shoe,Socks,155,888,1998,0.9,17.5,7.8,1.5
+Base Layer,Hiking Boot,190,811,2711,1.11,23.4,7.0,1.48
+Base Layer,Camp Sandal,128,811,1828,0.75,15.8,7.0,1.48
+Camp Sandal,Trousers,301,1828,1959,1.75,16.5,15.4,1.44
+Camp Sandal,Socks,303,1828,1998,1.77,16.6,15.2,1.42
+Hiking Boot,Rain Shell,205,2711,911,1.19,7.6,22.5,1.42
+Approach Shoe,Repair Kit,83,888,1137,0.48,9.3,7.3,1.41
+First Aid,Trail Runner,72,1347,649,0.42,5.3,11.1,1.41
+Dry Bag,Duffel,102,1153,1081,0.59,8.8,9.4,1.4
+Hiking Boot,Trousers,417,2711,1959,2.43,15.4,21.3,1.35
+Trail Runner,Trousers,100,649,1959,0.58,15.4,5.1,1.35
+Camp Sandal,Rain Shell,130,1828,911,0.76,7.1,14.3,1.34
+Duffel,Repair Kit,96,1081,1137,0.56,8.9,8.4,1.34
+Approach Shoe,Rain Shell,63,888,911,0.37,7.1,6.9,1.34
+Base Layer,Trail Runner,41,811,649,0.24,5.1,6.3,1.34
+Gaiters,Hydration Pack,107,1444,959,0.62,7.4,11.2,1.33
+Hydration Pack,Repair Kit,84,959,1137,0.49,8.8,7.4,1.32
+Hiking Boot,Socks,413,2711,1998,2.41,15.2,20.7,1.31
+Daypack,Dry Bag,87,989,1153,0.51,8.8,7.5,1.31
+Daypack,Repair Kit,86,989,1137,0.5,8.7,7.6,1.31
+Approach Shoe,Base Layer,55,888,811,0.32,6.2,6.8,1.31
+Rain Shell,Trail Runner,45,911,649,0.26,4.9,6.9,1.31
+Trail Runner,Trekking Poles,130,649,2650,0.76,20.0,4.9,1.3
+Camp Sandal,Insulated Jacket,61,1828,443,0.36,3.3,13.8,1.29
+Approach Shoe,Trousers,129,888,1959,0.75,14.5,6.6,1.27
+First Aid,Multi-day Pack,72,1347,720,0.42,5.3,10.0,1.27
+Duffel,Trekking Poles,211,1081,2650,1.23,19.5,8.0,1.26
+Daypack,Trekking Poles,193,989,2650,1.12,19.5,7.3,1.26
+Camp Sandal,Repair Kit,153,1828,1137,0.89,8.4,13.5,1.26
+Rain Shell,Repair Kit,76,911,1137,0.44,8.3,6.7,1.26
+Dry Bag,Multi-day Pack,61,1153,720,0.36,5.3,8.5,1.26
+Camp Sandal,Trekking Poles,349,1828,2650,2.03,19.1,13.2,1.24
+Dry Bag,Hydration Pack,79,1153,959,0.46,6.9,8.2,1.23
+First Aid,Hydration Pack,92,1347,959,0.54,6.8,9.6,1.22
+Dry Bag,Rain Shell,74,1153,911,0.43,6.4,8.1,1.21
+First Aid,GPS Unit,72,1347,762,0.42,5.3,9.4,1.2
+First Aid,Rain Shell,85,1347,911,0.5,6.3,9.3,1.19
+Dry Bag,Hiking Boot,214,1153,2711,1.25,18.6,7.9,1.17
+Dry Bag,Trail Runner,51,1153,649,0.3,4.4,7.9,1.17
+Approach Shoe,Gaiters,87,888,1444,0.51,9.8,6.0,1.16
+First Aid,Hiking Boot,244,1347,2711,1.42,18.1,9.0,1.15
+First Aid,Socks,180,1347,1998,1.05,13.4,9.0,1.15
+Multi-day Pack,Trekking Poles,128,720,2650,0.75,17.8,4.8,1.15
+Duffel,Gaiters,105,1081,1444,0.61,9.7,7.3,1.15
+GPS Unit,Repair Kit,58,762,1137,0.34,7.6,5.1,1.15
+Multi-day Pack,Repair Kit,55,720,1137,0.32,7.6,4.8,1.15
+Hydration Pack,Trekking Poles,169,959,2650,0.99,17.6,6.4,1.14
+Camp Sandal,Dry Bag,140,1828,1153,0.82,7.7,12.1,1.14
+Base Layer,Repair Kit,61,811,1137,0.36,7.5,5.4,1.13
+Duffel,First Aid,95,1081,1347,0.55,8.8,7.1,1.12
+Gaiters,Hiking Boot,254,1444,2711,1.48,17.6,9.4,1.11
+Camp Sandal,First Aid,160,1828,1347,0.93,8.8,11.9,1.11
+Approach Shoe,Trekking Poles,152,888,2650,0.89,17.1,5.7,1.11
+Daypack,Gaiters,92,989,1444,0.54,9.3,6.4,1.11
+Socks,Trail Runner,84,1998,649,0.49,4.2,12.9,1.11
+Family Tent,Tarp,71,595,1843,0.41,11.9,3.9,1.11
+Cook Set,Quilt,49,647,1175,0.29,7.6,4.2,1.11
+Down Bag,Water Filter,44,862,792,0.26,5.1,5.6,1.11
+Hiking Boot,Trekking Poles,455,2711,2650,2.65,16.8,17.2,1.09
+Dry Bag,Socks,147,1153,1998,0.86,12.7,7.4,1.09
+Gaiters,Multi-day Pack,66,1444,720,0.38,4.6,9.2,1.09
+Quilt,Water Filter,59,1175,792,0.34,5.0,7.4,1.09
+Dry Bag,GPS Unit,56,1153,762,0.33,4.9,7.3,1.09
+Quilt,Stove,75,1175,1017,0.44,6.4,7.4,1.08
+Bottle,Stove,70,1092,1017,0.41,6.4,6.9,1.08
+Base Layer,First Aid,69,811,1347,0.4,8.5,5.1,1.08
+Duffel,Multi-day Pack,49,1081,720,0.29,4.5,6.8,1.08
+Gaiters,Trousers,176,1444,1959,1.03,12.2,9.0,1.07
+Approach Shoe,Dry Bag,64,888,1153,0.37,7.2,5.6,1.07
+Daypack,First Aid,82,989,1347,0.48,8.3,6.1,1.06
+Down Bag,Gaiters,77,862,1444,0.45,8.9,5.3,1.06
+Approach Shoe,First Aid,74,888,1347,0.43,8.3,5.5,1.06
+Repair Kit,Satellite Messenger,45,1137,642,0.26,4.0,7.0,1.06
+Trekking Poles,Trousers,318,2650,1959,1.85,12.0,16.2,1.05
+Socks,Trekking Poles,321,1998,2650,1.87,16.1,12.1,1.04
+GPS Unit,Trekking Poles,122,762,2650,0.71,16.0,4.6,1.04
+Compass,Dry Bag,58,831,1153,0.34,7.0,5.0,1.04
+Repair Kit,Trousers,134,1137,1959,0.78,11.8,6.8,1.03
+Hiking Boot,Trail Runner,106,2711,649,0.62,3.9,16.3,1.03
+First Aid,Satellite Messenger,52,1347,642,0.3,3.9,8.1,1.03
+Hiking Boot,Repair Kit,183,2711,1137,1.07,6.8,16.1,1.02
+First Aid,Trousers,157,1347,1959,0.92,11.7,8.0,1.02
+First Aid,Gaiters,115,1347,1444,0.67,8.5,8.0,1.01
+Bottle,First Aid,87,1092,1347,0.51,8.0,6.5,1.01
+Cook Set,Gaiters,55,647,1444,0.32,8.5,3.8,1.01
+Camp Sandal,Gaiters,154,1828,1444,0.9,8.4,10.7,1.0
+Repair Kit,Socks,133,1137,1998,0.78,11.7,6.7,1.0
+Compass,Repair Kit,55,831,1137,0.32,6.6,4.8,1.0
+Gaiters,Socks,166,1444,1998,0.97,11.5,8.3,0.99
+Rain Shell,Trekking Poles,139,911,2650,0.81,15.3,5.2,0.99
+Duffel,Hydration Pack,60,1081,959,0.35,5.6,6.3,0.99
+Dry Bag,Trousers,129,1153,1959,0.75,11.2,6.6,0.98
+Bottle,Quilt,73,1092,1175,0.43,6.7,6.2,0.98
+Camp Sandal,Trail Runner,68,1828,649,0.4,3.7,10.5,0.98
+Insulated Jacket,Trekking Poles,67,443,2650,0.39,15.1,2.5,0.98
+Down Bag,First Aid,66,862,1347,0.38,7.7,4.9,0.98
+Backpacking Tent,Bivy,50,1539,570,0.29,3.2,8.8,0.98
+Backpacking Tent,Tarp,161,1539,1843,0.94,10.5,8.7,0.97
+Satellite Messenger,Trekking Poles,96,642,2650,0.56,15.0,3.6,0.97
+Bottle,Water Filter,49,1092,792,0.29,4.5,6.2,0.97
+Compass,Gaiters,67,831,1444,0.39,8.1,4.6,0.96
+Bivy,Tarp,59,570,1843,0.34,10.4,3.2,0.96
+Gaiters,Satellite Messenger,52,1444,642,0.3,3.6,8.1,0.96
+Gaiters,Repair Kit,91,1444,1137,0.53,6.3,8.0,0.95
+Dry Bag,Gaiters,91,1153,1444,0.53,7.9,6.3,0.94
+First Aid,Repair Kit,84,1347,1137,0.49,6.2,7.4,0.94
+Compass,Trekking Poles,119,831,2650,0.69,14.3,4.5,0.93
+Down Bag,Quilt,55,862,1175,0.32,6.4,4.7,0.93
+Rain Shell,Trousers,96,911,1959,0.56,10.5,4.9,0.92
+Compass,First Aid,60,831,1347,0.35,7.2,4.5,0.92
+First Aid,Water Filter,57,1347,792,0.33,4.2,7.2,0.92
+Daypack,Hydration Pack,51,989,959,0.3,5.2,5.3,0.92
+Base Layer,Trekking Poles,114,811,2650,0.66,14.1,4.3,0.91
+Base Layer,Socks,86,811,1998,0.5,10.6,4.3,0.91
+Synthetic Bag,Trekking Poles,74,525,2650,0.43,14.1,2.8,0.91
+Approach Shoe,Hydration Pack,45,888,959,0.26,5.1,4.7,0.91
+Base Layer,Dry Bag,49,811,1153,0.29,6.0,4.2,0.9
+Down Bag,Stove,46,862,1017,0.27,5.3,4.5,0.9
+Camp Sandal,Hiking Boot,256,1828,2711,1.49,14.0,9.4,0.89
+Gaiters,Trekking Poles,199,1444,2650,1.16,13.8,7.5,0.89
+Gaiters,Stove,76,1444,1017,0.44,5.3,7.5,0.89
+Repair Kit,Water Filter,46,1137,792,0.27,4.0,5.8,0.88
+First Aid,Trekking Poles,181,1347,2650,1.06,13.4,6.8,0.87
+Approach Shoe,Hiking Boot,122,888,2711,0.71,13.7,4.5,0.87
+Dry Bag,Quilt,69,1153,1175,0.4,6.0,5.9,0.87
+Bottle,Down Bag,48,1092,862,0.28,4.4,5.6,0.87
+Repair Kit,Trekking Poles,151,1137,2650,0.88,13.3,5.7,0.86
+First Aid,Stove,68,1347,1017,0.4,5.0,6.7,0.85
+Gaiters,Rain Shell,65,1444,911,0.38,4.5,7.1,0.85
+Base Layer,Gaiters,58,811,1444,0.34,7.2,4.0,0.85
+Daypack,Duffel,53,989,1081,0.31,5.4,4.9,0.85
+Base Layer,Trousers,78,811,1959,0.45,9.6,4.0,0.84
+GPS Unit,Gaiters,54,762,1444,0.31,7.1,3.7,0.84
+Dry Bag,Trekking Poles,147,1153,2650,0.86,12.7,5.5,0.83
+Trekking Poles,Water Filter,100,2650,792,0.58,3.8,12.6,0.82
+Dry Bag,First Aid,74,1153,1347,0.43,6.4,5.5,0.82
+Bottle,Dry Bag,60,1092,1153,0.35,5.5,5.2,0.82
+Dry Bag,Stove,56,1153,1017,0.33,4.9,5.5,0.82
+Approach Shoe,Duffel,46,888,1081,0.27,5.2,4.3,0.82
+Bottle,Gaiters,74,1092,1444,0.43,6.8,5.1,0.81
+Bivy,Trekking Poles,71,570,2650,0.41,12.5,2.7,0.81
+Dry Bag,Water Filter,43,1153,792,0.25,3.7,5.4,0.81
+Down Bag,Trekking Poles,107,862,2650,0.62,12.4,4.0,0.8
+Gaiters,Quilt,79,1444,1175,0.46,5.5,6.7,0.8
+First Aid,Quilt,74,1347,1175,0.43,5.5,6.3,0.8
+Rain Shell,Socks,84,911,1998,0.49,9.2,4.2,0.79
+Cook Set,First Aid,40,647,1347,0.23,6.2,3.0,0.79
+Quilt,Trekking Poles,141,1175,2650,0.82,12.0,5.3,0.78
+Duffel,Hiking Boot,134,1081,2711,0.78,12.4,4.9,0.78
+Daypack,Hiking Boot,122,989,2711,0.71,12.3,4.5,0.78
+First Aid,Tarp,113,1347,1843,0.66,8.4,6.1,0.78
+Sleeping Pad,Trekking Poles,46,380,2650,0.27,12.1,1.7,0.78
+Approach Shoe,Daypack,40,888,989,0.23,4.5,4.0,0.78
+Camp Sandal,Hydration Pack,79,1828,959,0.46,4.3,8.2,0.77
+Dry Bag,Repair Kit,59,1153,1137,0.34,5.1,5.2,0.77
+Down Bag,Repair Kit,44,862,1137,0.26,5.1,3.9,0.77
+Backpacking Tent,Family Tent,41,1539,595,0.24,2.7,6.9,0.77
+Cook Set,Trekking Poles,76,647,2650,0.44,11.7,2.9,0.76
+Bottle,Repair Kit,55,1092,1137,0.32,5.0,4.8,0.76
+Bottle,Trekking Poles,126,1092,2650,0.73,11.5,4.8,0.75
+Stove,Trekking Poles,118,1017,2650,0.69,11.6,4.5,0.75
+Backpacking Tent,First Aid,89,1539,1347,0.52,5.8,6.6,0.74
+Down Bag,Dry Bag,43,862,1153,0.25,5.0,3.7,0.74
+Backpacking Tent,Trekking Poles,171,1539,2650,1.0,11.1,6.5,0.72
+Camp Sandal,Duffel,83,1828,1081,0.48,4.5,7.7,0.72
+Approach Shoe,Camp Sandal,68,888,1828,0.4,7.7,3.7,0.72
+Gaiters,Water Filter,48,1444,792,0.28,3.3,6.1,0.72
+Camp Sandal,Daypack,75,1828,989,0.44,4.1,7.6,0.71
+Tarp,Trekking Poles,197,1843,2650,1.15,10.7,7.4,0.69
+Hiking Boot,Hydration Pack,104,2711,959,0.61,3.8,10.8,0.69
+Repair Kit,Tarp,84,1137,1843,0.49,7.4,4.6,0.69
+Gaiters,Tarp,105,1444,1843,0.61,7.3,5.7,0.68
+Repair Kit,Stove,46,1137,1017,0.27,4.0,4.5,0.68
+Quilt,Repair Kit,52,1175,1137,0.3,4.4,4.6,0.67
+Hiking Boot,Water Filter,82,2711,792,0.48,3.0,10.4,0.66
+Dry Bag,Tarp,82,1153,1843,0.48,7.1,4.4,0.66
+Hiking Boot,Multi-day Pack,75,2711,720,0.44,2.8,10.4,0.66
+Camp Sandal,Multi-day Pack,51,1828,720,0.3,2.8,7.1,0.66
+Socks,Trousers,149,1998,1959,0.87,7.5,7.6,0.65
+Hydration Pack,Trousers,70,959,1959,0.41,7.3,3.6,0.64
+Trousers,Water Filter,58,1959,792,0.34,3.0,7.3,0.64
+Backpacking Tent,Rain Shell,52,1539,911,0.3,3.4,5.7,0.64
+Backpacking Tent,Dry Bag,65,1539,1153,0.38,4.2,5.6,0.63
+Camp Sandal,GPS Unit,51,1828,762,0.3,2.8,6.7,0.63
+Backpacking Tent,Socks,112,1539,1998,0.65,7.3,5.6,0.62
+Duffel,Quilt,46,1081,1175,0.27,4.3,3.9,0.62
+Camp Sandal,Tarp,119,1828,1843,0.69,6.5,6.5,0.61
+Hydration Pack,Tarp,63,959,1843,0.37,6.6,3.4,0.61
+Camp Sandal,Cook Set,42,1828,647,0.24,2.3,6.5,0.61
+Daypack,Quilt,41,989,1175,0.24,4.1,3.5,0.61
+Bottle,Socks,76,1092,1998,0.44,7.0,3.8,0.6
+Multi-day Pack,Trousers,49,720,1959,0.29,6.8,2.5,0.6
+Bivy,Socks,40,570,1998,0.23,7.0,2.0,0.6
+Quilt,Socks,81,1175,1998,0.47,6.9,4.1,0.59
+Bottle,Trousers,73,1092,1959,0.43,6.7,3.7,0.59
+Stove,Trousers,68,1017,1959,0.4,6.7,3.5,0.59
+Backpacking Tent,Repair Kit,60,1539,1137,0.35,3.9,5.3,0.59
+Multi-day Pack,Tarp,46,720,1843,0.27,6.4,2.5,0.59
+Daypack,Trousers,65,989,1959,0.38,6.6,3.3,0.58
+Compass,Socks,56,831,1998,0.33,6.7,2.8,0.58
+Backpacking Tent,Base Layer,42,1539,811,0.24,2.7,5.2,0.58
+Satellite Messenger,Tarp,40,642,1843,0.23,6.2,2.2,0.58
+Backpacking Tent,Hiking Boot,139,1539,2711,0.81,9.0,5.1,0.57
+Socks,Tarp,123,1998,1843,0.72,6.2,6.7,0.57
+Tarp,Trousers,121,1843,1959,0.71,6.6,6.2,0.57
+Backpacking Tent,Trousers,101,1539,1959,0.59,6.6,5.2,0.57
+Bottle,Hiking Boot,98,1092,2711,0.57,9.0,3.6,0.57
+Compass,Trousers,54,831,1959,0.31,6.5,2.8,0.57
+GPS Unit,Tarp,47,762,1843,0.27,6.2,2.6,0.57
+Cook Set,Trousers,42,647,1959,0.24,6.5,2.1,0.57
+Cook Set,Hiking Boot,57,647,2711,0.33,8.8,2.1,0.56
+Backpacking Tent,Gaiters,71,1539,1444,0.41,4.6,4.9,0.55
+Duffel,Socks,69,1081,1998,0.4,6.4,3.5,0.55
+Down Bag,Trousers,54,862,1959,0.31,6.3,2.8,0.55
+Family Tent,Trekking Poles,51,595,2650,0.3,8.6,1.9,0.55
+Backpacking Tent,Hydration Pack,47,1539,959,0.27,3.1,4.9,0.55
+Hiking Boot,Stove,87,2711,1017,0.51,3.2,8.6,0.54
+Duffel,Trousers,67,1081,1959,0.39,6.2,3.4,0.54
+Camp Sandal,Stove,59,1828,1017,0.34,3.2,5.8,0.54
+Daypack,Tarp,57,989,1843,0.33,5.8,3.1,0.54
+Rain Shell,Tarp,53,911,1843,0.31,5.8,2.9,0.54
+GPS Unit,Socks,48,762,1998,0.28,6.3,2.4,0.54
+Camp Sandal,Compass,48,1828,831,0.28,2.6,5.8,0.54
+Cook Set,Socks,41,647,1998,0.24,6.3,2.1,0.54
+Camp Sandal,Quilt,66,1828,1175,0.38,3.6,5.6,0.53
+GPS Unit,Hiking Boot,64,762,2711,0.37,8.4,2.4,0.53
+Duffel,Tarp,61,1081,1843,0.36,5.6,3.3,0.53
+Bottle,Camp Sandal,60,1092,1828,0.35,5.5,3.3,0.52
+Base Layer,Tarp,45,811,1843,0.26,5.5,2.4,0.52
+Backpacking Tent,Camp Sandal,84,1539,1828,0.49,5.5,4.6,0.51
+Quilt,Trousers,69,1175,1959,0.4,5.9,3.5,0.51
+Hiking Boot,Satellite Messenger,52,2711,642,0.3,1.9,8.1,0.51
+GPS Unit,Trousers,44,762,1959,0.26,5.8,2.2,0.51
+Multi-day Pack,Socks,43,720,1998,0.25,6.0,2.2,0.51
+Approach Shoe,Backpacking Tent,41,888,1539,0.24,4.6,2.7,0.51
+Hiking Boot,Tarp,147,2711,1843,0.86,5.4,8.0,0.5
+Socks,Stove,58,1998,1017,0.34,2.9,5.7,0.49
+Bivy,Hiking Boot,44,570,2711,0.26,7.7,1.6,0.49
+Daypack,Socks,55,989,1998,0.32,5.6,2.8,0.48
+Backpacking Tent,Daypack,43,1539,989,0.25,2.8,4.3,0.48
+Hydration Pack,Socks,52,959,1998,0.3,5.4,2.6,0.47
+Camp Sandal,Water Filter,40,1828,792,0.23,2.2,5.1,0.47
+Hiking Boot,Quilt,84,2711,1175,0.49,3.1,7.1,0.45
+Down Bag,Hiking Boot,61,862,2711,0.36,7.1,2.3,0.45
+Approach Shoe,Tarp,43,888,1843,0.25,4.8,2.3,0.45
+Compass,Hiking Boot,58,831,2711,0.34,7.0,2.1,0.44
+Down Bag,Socks,44,862,1998,0.26,5.1,2.2,0.44
+Backpacking Tent,Duffel,43,1539,1081,0.25,2.8,4.0,0.44
